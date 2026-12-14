@@ -1,0 +1,35 @@
+# AWS credentials and config
+.aws/
+credentials
+
+# Private keys and certificates
+*.pem
+*.key
+*.ppk
+
+# Environment and secret files
+.env
+.env.*
+
+# Terraform state and working files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# CloudFormation outputs and packaged templates
+cfn-outputs/
+packaged*.yaml
+.aws-sam/
+
+# Editor junk
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
